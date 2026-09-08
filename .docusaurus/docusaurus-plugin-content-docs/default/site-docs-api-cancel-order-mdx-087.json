@@ -1,7 +1,7 @@
 {
   "id": "api/cancel-order",
   "title": "Отмена заказа",
-  "description": "{/*",
+  "description": "<ApiPlayground",
   "source": "@site/docs/api/cancel-order.mdx",
   "sourceDirName": "api",
   "slug": "/api/cancel-order",
@@ -10,14 +10,16 @@
   "unlisted": false,
   "tags": [],
   "version": "current",
+  "sidebarPosition": 5,
   "frontMatter": {
     "title": "Отмена заказа",
-    "sidebar_label": "Отмена заказа"
+    "sidebar_label": "Отмена заказа",
+    "sidebar_position": 5
   },
   "sidebar": "apiSidebar",
   "previous": {
-    "title": "Статус заказа",
-    "permalink": "/docs/api/get-order"
+    "title": "История отслеживания заказа",
+    "permalink": "/docs/api/tracking-history"
   },
   "next": {
     "title": "Список услуг",
