@@ -39,15 +39,15 @@ export default [
   },
   {
     path: '/docs',
-    component: ComponentCreator('/docs', 'e12'),
+    component: ComponentCreator('/docs', 'e0b'),
     routes: [
       {
         path: '/docs',
-        component: ComponentCreator('/docs', 'e02'),
+        component: ComponentCreator('/docs', '909'),
         routes: [
           {
             path: '/docs',
-            component: ComponentCreator('/docs', '645'),
+            component: ComponentCreator('/docs', 'b93'),
             routes: [
               {
                 path: '/docs/api/cancel-order',
@@ -68,6 +68,12 @@ export default [
                 sidebar: "apiSidebar"
               },
               {
+                path: '/docs/api/list-orders',
+                component: ComponentCreator('/docs/api/list-orders', 'c53'),
+                exact: true,
+                sidebar: "apiSidebar"
+              },
+              {
                 path: '/docs/api/list-services',
                 component: ComponentCreator('/docs/api/list-services', '6fc'),
                 exact: true,
@@ -80,6 +86,18 @@ export default [
                 sidebar: "apiSidebar"
               },
               {
+                path: '/docs/api/tracking-history',
+                component: ComponentCreator('/docs/api/tracking-history', '512'),
+                exact: true,
+                sidebar: "apiSidebar"
+              },
+              {
+                path: '/docs/user-guide/account',
+                component: ComponentCreator('/docs/user-guide/account', '082'),
+                exact: true,
+                sidebar: "userGuideSidebar"
+              },
+              {
                 path: '/docs/user-guide/create-order',
                 component: ComponentCreator('/docs/user-guide/create-order', 'c7f'),
                 exact: true,
@@ -87,7 +105,18 @@ export default [
               },
               {
                 path: '/docs/user-guide/payment',
-                component: ComponentCreator('/docs/user-guide/payment', '705'),
+                component: ComponentCreator('/docs/user-guide/payment', 'aed'),
+                exact: true
+              },
+              {
+                path: '/docs/user-guide/payment-business',
+                component: ComponentCreator('/docs/user-guide/payment-business', '2d3'),
+                exact: true,
+                sidebar: "userGuideSidebar"
+              },
+              {
+                path: '/docs/user-guide/payment-individuals',
+                component: ComponentCreator('/docs/user-guide/payment-individuals', 'b44'),
                 exact: true,
                 sidebar: "userGuideSidebar"
               },
